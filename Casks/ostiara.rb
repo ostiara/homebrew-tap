@@ -4,21 +4,21 @@ cask "ostiara" do
 
   on_macos do
     on_arm do
-      sha256 "d55de30e822a70708677f23e65c38c2e0bec796b2c1356b54e55230d41804dad"
+      sha256 "50defb0ff338721888fbe047acbdf5174cb6e2a2139db333123c1cfb38bbb8e2"
       url "https://github.com/ostiara/ostiara/releases/download/v#{version}/ostiara_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "1fa5c6c4ebe322f1efe1744d221a60a4042de5bb803c2adaef8836d436b9471f"
+      sha256 "ad3d13ea88b611a5cfea863d5a1a06c91cc98b0e612b3cb7c012a76866fd05d5"
       url "https://github.com/ostiara/ostiara/releases/download/v#{version}/ostiara_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "999a37cb07af8d96779a6870ba04d6b5fe35e66b4137c5e01ccc452f5feaef82"
+      sha256 "0dd1e7fe476ca8c8abe8f56ed08b015e08466972f091ce871df09c97ff39652c"
       url "https://github.com/ostiara/ostiara/releases/download/v#{version}/ostiara_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "c5a38f3af85a2ab7857bf381654921359b871bec38b8e9e2fcafa9ed8e9df4b1"
+      sha256 "b4a7df119006b0db6c375d42d4613d23c721f9f7eb110b85cf5a9a099fc7ce46"
       url "https://github.com/ostiara/ostiara/releases/download/v#{version}/ostiara_#{version}_linux_amd64.tar.gz"
     end
   end
